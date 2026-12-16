@@ -1,3 +1,4 @@
+#include <cstdlib>
 #include <iostream>
 #define MAP_VERTICAL 29
 #define MAP_HORIZONTAL 120
@@ -156,31 +157,4 @@ int main()
 
 	}
 }
-
-/* intento del movimiento 
-#include <cstdio>
-
-void movePlayer(char direction) {
-}
-
-int main() {
-  while (true) {
-    char input = getch();
-
-    if (input == 'w') {
-      movePlayer('U');
-    } else if (input == 'a') {
-      movePlayer('L');
-    } else if (input == 's') {
-      movePlayer('D');
-    } else if (input == 'd') {
-      movePlayer('R');
-    }
-  }
-
-  return 0;
-}
-
-
-
 
